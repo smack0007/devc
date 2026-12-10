@@ -1,0 +1,14 @@
+{
+  "name": "devc",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "remoteUser": "devc",
+  "postCreateCommand": "./devc-post-create.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": ["GitHub.copilot", "GitHub.copilot-chat"]
+    }
+  }
+}
