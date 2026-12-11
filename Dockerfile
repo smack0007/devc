@@ -3,6 +3,7 @@ FROM debian:trixie-slim
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
       bash \
+      ca-certificates \
       git \
     && rm -rf /var/lib/apt/lists/* \
     && groupadd -g 1000 __devc__ \
