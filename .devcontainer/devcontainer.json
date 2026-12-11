@@ -1,10 +1,10 @@
 {
-  "name": "devc",
+  "name": "__devc__",
   "build": {
     "dockerfile": "../Dockerfile",
     "context": ".."
   },
-  "remoteUser": "devc",
+  "remoteUser": "__devc__",
   "postCreateCommand": "./devc-post-create.sh",
   "customizations": {
     "vscode": {

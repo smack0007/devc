@@ -2,7 +2,7 @@
 
 REPO_PATH=$(CDPATH= cd "$(dirname "$0")" && pwd)
 DEVCONTAINER_JSON="$REPO_PATH/.devcontainer/devcontainer.json"
-WORKSPACE_FOLDER="/workspaces/devc"
+WORKSPACE_FOLDER="/workspaces/__devc__"
 
 echo "Starting dev container in '$REPO_PATH'..."
 devcontainer up --workspace-folder "$REPO_PATH" || exit 1

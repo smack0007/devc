@@ -5,10 +5,10 @@ RUN apt-get update \
       bash \
       git \
     && rm -rf /var/lib/apt/lists/* \
-    && groupadd -g 1000 devc \
-    && useradd -m -u 1000 -g devc -s /bin/bash devc
+    && groupadd -g 1000 __devc__ \
+    && useradd -m -u 1000 -g __devc__ -s /bin/bash __devc__
 
 WORKDIR /workspace
-USER devc
+USER __devc__
 
 CMD ["sleep", "infinity"]
